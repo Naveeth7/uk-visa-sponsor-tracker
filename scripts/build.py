@@ -34,12 +34,12 @@ def evidence(path):
     with path.open(encoding='utf-8-sig',newline='') as f:
         for r in csv.DictReader(f):
             name,year,metric,route,soc,occupation,count,source=(r[k].strip() for k in ('organisation','year','metric','route','soc','occupation','count','source'))
-            if not name or not re.fullmatch(r'20\d{2}',year) or metric not in ('assigned','used','granted') or route!='Skilled Worker' or not source.startswith('https://') or not re.fullmatch(r'\d+|1-5',count) or (soc and not re.fullmatch(r'\d{4}',soc)) or bool(soc)!=bool(occupation):
+            if not name or not re.fullmatch(r'20\d{2}(?:-20\d{2})?',year) or metric not in ('assigned','used','granted','applications') or route not in ('Skilled Worker','Skilled Worker / Tier 2') or not source.startswith('https://') or not re.fullmatch(r'\d+\+?|1-5|0-5',count) or (soc and not re.fullmatch(r'\d{4}',soc)) or bool(soc)!=bool(occupation):
                 raise ValueError('Invalid evidence row: '+str(r))
             key=(name,year,metric,route,soc)
             if key in seen: raise ValueError('Duplicate evidence row: '+str(key))
             seen.add(key)
-            out[name].append([year,metric,soc,occupation,count,source])
+            out[name].append([year,metric,soc,occupation,count,source,route])
     return out
 def build(raw,date,source,output,evidence_path,minimum=10000):
     rows=read_register(raw)
