@@ -41,13 +41,15 @@ def evidence(path):
             seen.add(key)
             out[name].append([year,metric,soc,occupation,count,source,route])
     return out
-def build(raw,date,source,output,evidence_path,minimum=10000):
+def build(raw,date,source,output,evidence_path,minimum=10000,history_path=None):
     rows=read_register(raw)
     if len(rows)<minimum:raise ValueError('Register unexpectedly small')
     counts=collections.Counter(r[0] for r in rows)
     ev=evidence(evidence_path)
     matched={name:items for name,items in ev.items() if counts[name]==1}
-    doc={'date':date,'source':source,'records':rows,'evidence':matched,'counts':{'locations':len(rows),'names':len({r[0].casefold() for r in rows}),'skilledNames':len({r[0].casefold() for r in rows if any(a[0]=='Skilled Worker' for a in r[3])}),'skilledLocations':sum(any(a[0]=='Skilled Worker' for a in r[3]) for r in rows),'evidenceNames':len(matched)}}
+    history_raw=json.loads(gzip.decompress(history_path.read_bytes())) if history_path and history_path.exists() else {}
+    history={name:items for name,items in history_raw.items() if counts[name]==1}
+    doc={'history':history,'date':date,'source':source,'records':rows,'evidence':matched,'counts':{'locations':len(rows),'names':len({r[0].casefold() for r in rows}),'skilledNames':len({r[0].casefold() for r in rows if any(a[0]=='Skilled Worker' for a in r[3])}),'skilledLocations':sum(any(a[0]=='Skilled Worker' for a in r[3]) for r in rows),'evidenceNames':len(set(matched)|set(history)),'primaryNames':len(history),'skilledHistoryNames':sum(v[0] is not None or v[1] is not None for v in history.values())}}
     output.parent.mkdir(parents=True,exist_ok=True)
     tmp=output.with_suffix('.tmp')
     tmp.write_text(json.dumps(doc,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
@@ -58,4 +60,4 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--refresh',action='store_true');p.add_argument('--input',type=pathlib.Path,default=ROOT/'data/register.csv.gz');p.add_argument('--date',default='2026-12-17');p.add_argument('--output',type=pathlib.Path,default=ROOT/'site/register.json');p.add_argument('--evidence',type=pathlib.Path,default=ROOT/'data/evidence.csv');a=p.parse_args()
     raw,date,source=download() if a.refresh else (a.input.read_bytes(),a.date,URL)
     datetime.date.fromisoformat(date)
-    build(raw,date,source,a.output,a.evidence)
+    build(raw,date,source,a.output,a.evidence,history_path=ROOT/'data/history.json.gz')

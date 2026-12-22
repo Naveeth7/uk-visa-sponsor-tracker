@@ -1,52 +1,10 @@
 organisation,year,metric,route,soc,occupation,count,source
-Coventry City Council,2021,assigned,Skilled Worker,,,10,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2022,assigned,Skilled Worker,,,17,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2023,assigned,Skilled Worker,,,42,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2024,assigned,Skilled Worker,,,59,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2022,applications,Skilled Worker / Tier 2,,,6+,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2023,applications,Skilled Worker / Tier 2,,,11+,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2024,applications,Skilled Worker / Tier 2,,,8+,https://www.checkall.co.uk/company/coventry-city-council
-Coventry City Council,2025,applications,Skilled Worker / Tier 2,,,25+,https://www.checkall.co.uk/company/coventry-city-council
 Coventry City Council,2021-2025,applications,Skilled Worker / Tier 2,2461,Social workers,44+,https://www.checkall.co.uk/company/coventry-city-council
-Roofoods Ltd t/a Deliveroo,2021,assigned,Skilled Worker,,,120,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2022,assigned,Skilled Worker,,,125,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2023,assigned,Skilled Worker,,,19,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2024,assigned,Skilled Worker,,,55,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2021,applications,Skilled Worker / Tier 2,,,80+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2022,applications,Skilled Worker / Tier 2,,,92+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2024,applications,Skilled Worker / Tier 2,,,21+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Roofoods Ltd t/a Deliveroo,2025,applications,Skilled Worker / Tier 2,,,57+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
 Roofoods Ltd t/a Deliveroo,2021-2025,applications,Skilled Worker / Tier 2,2134,Programmers and software development professionals,188+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
 Roofoods Ltd t/a Deliveroo,2021-2025,applications,Skilled Worker / Tier 2,2431,Management consultants and business analysts,56+,https://www.checkall.co.uk/company/roofoods-ltd-t-a-deliveroo
-Monzo Bank Ltd,2021,assigned,Skilled Worker,,,50,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2022,assigned,Skilled Worker,,,39,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2023,assigned,Skilled Worker,,,38,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2024,assigned,Skilled Worker,,,42,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2021,applications,Skilled Worker / Tier 2,,,24+,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2022,applications,Skilled Worker / Tier 2,,,17+,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2023,applications,Skilled Worker / Tier 2,,,17+,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2024,applications,Skilled Worker / Tier 2,,,11+,https://www.checkall.co.uk/company/monzo-bank-ltd
-Monzo Bank Ltd,2025,applications,Skilled Worker / Tier 2,,,29+,https://www.checkall.co.uk/company/monzo-bank-ltd
 Monzo Bank Ltd,2021-2025,applications,Skilled Worker / Tier 2,2134,Programmers and software development professionals,76+,https://www.checkall.co.uk/company/monzo-bank-ltd
 Monzo Bank Ltd,2021-2025,applications,Skilled Worker / Tier 2,2133,"IT business analysts, architects and systems designers",6+,https://www.checkall.co.uk/company/monzo-bank-ltd
-Qube Research & Technologies Limited,2021,assigned,Skilled Worker,,,12,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2022,assigned,Skilled Worker,,,29,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2023,assigned,Skilled Worker,,,57,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2024,assigned,Skilled Worker,,,74,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2022,applications,Skilled Worker / Tier 2,,,10+,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2023,applications,Skilled Worker / Tier 2,,,31+,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2024,applications,Skilled Worker / Tier 2,,,62+,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Qube Research & Technologies Limited,2025,applications,Skilled Worker / Tier 2,,,115+,https://www.checkall.co.uk/company/qube-research-technologies-limited
 Qube Research & Technologies Limited,2021-2025,applications,Skilled Worker / Tier 2,2134,Programmers and software development professionals,99+,https://www.checkall.co.uk/company/qube-research-technologies-limited
 Qube Research & Technologies Limited,2021-2025,applications,Skilled Worker / Tier 2,2133,"IT business analysts, architects and systems designers",19+,https://www.checkall.co.uk/company/qube-research-technologies-limited
-Infosys Limited,2021,assigned,Skilled Worker,,,135,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2022,assigned,Skilled Worker,,,281,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2023,assigned,Skilled Worker,,,209,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2024,assigned,Skilled Worker,,,219,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2021,applications,Skilled Worker / Tier 2,,,97+,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2022,applications,Skilled Worker / Tier 2,,,260+,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2023,applications,Skilled Worker / Tier 2,,,211+,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2024,applications,Skilled Worker / Tier 2,,,188+,https://www.checkall.co.uk/company/infosys-limited
-Infosys Limited,2025,applications,Skilled Worker / Tier 2,,,238+,https://www.checkall.co.uk/company/infosys-limited
 Infosys Limited,2021-2025,applications,Skilled Worker / Tier 2,2134,Programmers and software development professionals,118+,https://www.checkall.co.uk/company/infosys-limited
 Infosys Limited,2021-2025,applications,Skilled Worker / Tier 2,2133,"IT business analysts, architects and systems designers",327+,https://www.checkall.co.uk/company/infosys-limited
